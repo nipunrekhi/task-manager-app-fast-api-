@@ -2329,3 +2329,6 @@ CREATE TABLE task (
 2026-06-15 13:22:03 | INFO     | app.services.cleanup_service | cleanup_service.py:19 | Deleted 0 expired refresh tokens
 2026-06-15 13:23:03 | INFO     | app.services.cleanup_service | cleanup_service.py:19 | Deleted 0 expired refresh tokens
 2026-06-15 13:24:03 | INFO     | app.services.cleanup_service | cleanup_service.py:19 | Deleted 0 expired refresh tokens
+2026-06-15 13:25:03 | INFO     | app.services.cleanup_service | cleanup_service.py:19 | Deleted 0 expired refresh tokens
+2026-06-15 13:26:03 | INFO     | app.services.cleanup_service | cleanup_service.py:19 | Deleted 0 expired refresh tokens
+2026-06-15 13:27:03 | INFO     | app.services.cleanup_service | cleanup_service.py:19 | Deleted 0 expired refresh tokens
