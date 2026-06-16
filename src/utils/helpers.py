@@ -50,3 +50,15 @@ def create_refresh_token(user_id) -> str:
         + timedelta(days=settings.REFRESH_TOKEN_EXPIRE_DAYS),
     }
     return jwt.encode(payload, settings.SECRET_KEY, algorithm=settings.ALGORITHM)
+
+
+def make_cache_key(namespace: str, version: int, args, kwargs):
+    key_parts = [namespace, f"v{version}"]
+
+    for a in args:
+        key_parts.append(str(a))
+
+    for k, v in sorted(kwargs.items()):
+        key_parts.append(f"{k}={v}")
+
+    return ":".join(key_parts)

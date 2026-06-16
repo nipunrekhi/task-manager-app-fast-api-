@@ -1,0 +1,6 @@
+logs/
+.venv/
+.fastapicloud/
+.pytest_cache/
+.ruff_cache/
+.vscode/
